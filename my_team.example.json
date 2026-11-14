@@ -1,0 +1,8 @@
+{
+  "squad": ["Raya", "Dubravka", "De Cuyper", "Calafiori",
+            "Davis", "B.Fernandes", "Mbeumo", "Anderson",
+            "Szoboszlai", "Joao Pedro", "Calvert-Lewin", "Haaland",
+            "Hughes", "Thomas", "Diop"],
+  "bank": 0.9,
+  "free_transfers": 3
+}

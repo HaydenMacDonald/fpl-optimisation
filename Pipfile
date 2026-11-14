@@ -1,0 +1,17 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = ">=1.5"
+numpy = ">=1.23"
+pulp = ">=2.7"
+requests = ">=2.28"
+
+[dev-packages]
+
+[scripts]
+backtest = "python run_backtest.py"
+live = "python run_live.py"
+test = "python tests/test_live_pipeline.py"
